@@ -1,23 +1,21 @@
-## Hi there 👋
-**A few facts about me:**
-- I'm Hubert 😄
-- 1-st grade ICT student 🔭
+## Hi, I'm Hubert 👋
 
-- 🔭 I’m currently looking for a job as Software Developer
-- 🌱 I’m currently learning ML, virtualization methods
-- 📫 How to reach me: https://hubertmaka.github.io
-- 😄 Python, Java, C, PLpgSQL, JavaScript 
-<!--
-**norka02/norka02** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer in Kraków. I build backend systems and AI applications in **Java (Spring)** and **Python (FastAPI, LangChain)**,
+and run them on **Kubernetes in Azure**. MSc in Cybersecurity from AGH University of Krakow.
 
-Here are some ideas to get you started:
+**Portfolio:** <https://hubertmaka.github.io>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Projects worth a look
+
+| Project | What it does | Built with |
+|---|---|---|
+| [speech-enhancement](https://github.com/hubertmaka/speech-enhancement) | Master's thesis: restores clean speech from noisy recordings. [Compared with seven published models](https://github.com/hubertmaka/speech-enhancement-evaluations) | PyTorch Lightning, GAN, HiFi-GAN |
+| [culinary-agent](https://github.com/hubertmaka/culinary-agent) | Turns a link, photo or text into a structured recipe and guides you through cooking by voice | Spring Boot, Spring AI, Gemini, ElevenLabs |
+| [pq-algorithm-comparison-app](https://github.com/hubertmaka/pq-algorithm-comparison-app) | Shows what it costs to replace RSA and elliptic curves with post-quantum algorithms | Python, liboqs, Streamlit |
+| [digital-notary](https://github.com/hubertmaka/digital-notary) | Proves that a land registry document has not been altered | Solidity, Hardhat, React, IPFS |
+| [URL-Phishing-Detection](https://github.com/hubertmaka/URL-Phishing-Detection) | Judges a link by how it is written, 91.3% accuracy | scikit-learn, Flask |
+| [gesture-recognition](https://github.com/hubertmaka/gesture-recognition) | Engineering thesis: recognises 27 hand gestures in video | TensorFlow, Keras, OpenCV |
+
+### Contact
+
+[LinkedIn](https://www.linkedin.com/in/hubert-m%C4%85ka-61ab52302/)
